@@ -1,0 +1,40 @@
+# Compiled Object files
+*.o
+*.obj
+*.a
+*.lib
+
+# Executables
+*.bin
+*.elf
+*.exe
+
+# PROS
+bin/
+.vscode/
+.cache/
+compile_commands.json
+temp.log
+temp.errors
+*.ini
+.d/
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE Files
+.vs/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.clang-format
+
+# Build artifacts
+*.log
+*.cache
